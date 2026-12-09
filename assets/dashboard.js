@@ -1,0 +1,1 @@
+document.getElementById("choose").addEventListener("change",e=>document.querySelectorAll(".pattern").forEach(p=>p.hidden=p.id!=="panel-"+e.target.value));

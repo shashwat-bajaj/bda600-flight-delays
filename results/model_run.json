@@ -1,0 +1,68 @@
+{
+  "training_pool_rows": 1569807,
+  "training_sample_rows": 200000,
+  "test_rows": 527238,
+  "training_sample_late_rate": 0.247185,
+  "test_late_rate": 0.2388769398260368,
+  "training_period": "Jan\u2013Sep 2025",
+  "testing_period": "Oct\u2013Dec 2025",
+  "features": [
+    "airline",
+    "origin",
+    "destination",
+    "day_of_week",
+    "scheduled_departure_hour",
+    "scheduled_arrival_hour",
+    "month",
+    "scheduled_elapsed_minutes",
+    "distance_miles"
+  ],
+  "threshold": 0.5,
+  "seed": 42,
+  "model_parameters": {
+    "majority_baseline": {
+      "constant": null,
+      "random_state": null,
+      "strategy": "most_frequent"
+    },
+    "logistic_regression": {
+      "C": 1.0,
+      "class_weight": null,
+      "dual": false,
+      "fit_intercept": true,
+      "intercept_scaling": 1,
+      "l1_ratio": null,
+      "max_iter": 500,
+      "multi_class": "deprecated",
+      "n_jobs": null,
+      "penalty": "l2",
+      "random_state": 42,
+      "solver": "liblinear",
+      "tol": 0.0001,
+      "verbose": 0,
+      "warm_start": false
+    },
+    "random_forest": {
+      "bootstrap": true,
+      "ccp_alpha": 0.0,
+      "class_weight": null,
+      "criterion": "gini",
+      "max_depth": 16,
+      "max_features": "sqrt",
+      "max_leaf_nodes": null,
+      "max_samples": null,
+      "min_impurity_decrease": 0.0,
+      "min_samples_leaf": 10,
+      "min_samples_split": 2,
+      "min_weight_fraction_leaf": 0.0,
+      "monotonic_cst": null,
+      "n_estimators": 80,
+      "n_jobs": 2,
+      "oob_score": false,
+      "random_state": 42,
+      "verbose": 0,
+      "warm_start": false
+    }
+  },
+  "note": "Initial fixed-parameter comparison; no hyperparameter optimization or test-driven selection."
+}

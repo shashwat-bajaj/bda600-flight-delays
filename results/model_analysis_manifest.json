@@ -1,0 +1,99 @@
+{
+  "generated_utc": "2026-11-30T06:34:11.816903+00:00",
+  "source_manifest": {
+    "generated_utc": "2026-11-30T05:49:15.266790+00:00",
+    "dataset": "BTS Reporting Carrier On-Time Performance 2025",
+    "source": "https://www.transtats.bts.gov/PREZIP/",
+    "selected_origin_airports": [
+      "ATL",
+      "DFW",
+      "DEN",
+      "ORD",
+      "LAX",
+      "JFK",
+      "SFO",
+      "SEA",
+      "MIA",
+      "BOS"
+    ],
+    "months_processed": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "outcome": "ArrDelay >= 15, for non-cancelled and non-diverted flights with valid fields",
+    "classification_split": "Jan\u2013Sep 2025 training; Oct\u2013Dec 2025 testing (when all months used)",
+    "files": [
+      {
+        "filename": "On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2025_1.zip",
+        "size_bytes": 27108664,
+        "sha256": "868387dcedaef1b8d8392e608e642219fde50d594c3cf2094aec858167629ccf"
+      },
+      {
+        "filename": "On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2025_2.zip",
+        "size_bytes": 25302583,
+        "sha256": "12dc8dbdb3c8b3c20d4c00a8b188196ae202f781a8760871ae502a9c733d0ecd"
+      },
+      {
+        "filename": "On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2025_3.zip",
+        "size_bytes": 30544825,
+        "sha256": "9c80fbc2112cdbf3f0613ec2001ba019b3ad75511cd69657080736e7eda9cef4"
+      },
+      {
+        "filename": "On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2025_4.zip",
+        "size_bytes": 29369186,
+        "sha256": "f3718431e988e2afd53a1714dfca37f67355b6fc06b02eb506bffa39300d608c"
+      },
+      {
+        "filename": "On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2025_5.zip",
+        "size_bytes": 30830593,
+        "sha256": "17c3419d7169b313b2bc8ddd3fd57e1e2d4d959c35f2da17f6a5610d4bac7d63"
+      },
+      {
+        "filename": "On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2025_6.zip",
+        "size_bytes": 31131411,
+        "sha256": "087b75e4e059516ca1181e58955d062f341933adb2706e5b2404ed10c9ecbdc6"
+      },
+      {
+        "filename": "On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2025_7.zip",
+        "size_bytes": 32208704,
+        "sha256": "74309a3a734d5104b4c212390c06eb3acacff15124b9cea49ba7d69a609a0d19"
+      },
+      {
+        "filename": "On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2025_8.zip",
+        "size_bytes": 30864245,
+        "sha256": "405668b8a807266236a635efbc1e9364abfb756db1a5c895e45abc9c7b7684f1"
+      },
+      {
+        "filename": "On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2025_9.zip",
+        "size_bytes": 28151630,
+        "sha256": "adc722b1c14944451b20ddcdbeec69bbc092310ab8044f758b8f4b82fde8d017"
+      },
+      {
+        "filename": "On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2025_10.zip",
+        "size_bytes": 30723803,
+        "sha256": "05d14d3fd67fa3e04b97c4d6bc7386f4a6c1cda13d2506cf0e9f0a6c620ed111"
+      },
+      {
+        "filename": "On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2025_11.zip",
+        "size_bytes": 28847755,
+        "sha256": "6d5b68eea3ebb25f3cb2843e701a6c809b5455301b3bbd7802a20d522ed770c8"
+      },
+      {
+        "filename": "On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2025_12.zip",
+        "size_bytes": 30337431,
+        "sha256": "a2af96d186bc9997fef47382b8589198281c9a722286d88f30032af8ee7dcd0f"
+      }
+    ]
+  },
+  "stage": "models"
+}
