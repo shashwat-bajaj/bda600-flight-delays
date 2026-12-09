@@ -37,6 +37,6 @@ python scripts/explore_and_model.py --stage models
 
 These commands download the large monthly data archives and generate new outputs under `outputs/`. Do not commit the raw or processed data files.
 
-## Academic use
+## Analysis scope
 
-Review the website and use AI-assisted materials only within the instructor's approved guidelines. The package presents the existing analytical outputs, not new experiments.
+The package presents the existing analytical outputs, not new experiments.
